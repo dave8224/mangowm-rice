@@ -1,0 +1,55 @@
+configuration {
+  modi: "drun";
+  show-icons: true;
+}
+
+* {
+  background-color: #111827;
+  text-color: #f9fafb;
+  border-color: #60a5fa;
+  selected-normal-background: #2563eb;
+  selected-normal-foreground: #ffffff;
+}
+
+window {
+  width: 700px;
+  border: 2px;
+  border-radius: 14px;
+  background-color: @background-color;
+}
+
+mainbox {
+  background-color: @background-color;
+  padding: 12px;
+}
+
+inputbar {
+  background-color: #1f2937;
+  text-color: @text-color;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+entry {
+  text-color: @text-color;
+}
+
+listview {
+  background-color: @background-color;
+  lines: 10;
+}
+
+element {
+  background-color: @background-color;
+  text-color: @text-color;
+  padding: 8px;
+}
+
+element selected.normal {
+  background-color: @selected-normal-background;
+  text-color: @selected-normal-foreground;
+}
+
+element-text {
+  text-color: inherit;
+}

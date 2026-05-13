@@ -1,0 +1,82 @@
+* {
+  font-family: "JetBrainsMono Nerd Font", "FiraCode Nerd Font", monospace;
+  font-size: 13px;
+  border: none;
+  min-height: 0;
+}
+
+window#waybar {
+  background: rgba(16, 18, 27, 0.72);
+  color: #e6e6f0;
+  border-radius: 16px;
+  border: 1px solid rgba(180, 120, 255, 0.35);
+}
+
+#custom-launcher,
+#custom-power,
+#clock,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#battery,
+#tray,
+#taskbar {
+  background: rgba(40, 42, 60, 0.72);
+  padding: 4px 11px;
+  margin: 5px 3px;
+  border-radius: 13px;
+}
+
+#custom-launcher {
+  color: #89dceb;
+  font-size: 18px;
+  padding: 4px 14px;
+}
+
+#custom-power {
+  color: #f38ba8;
+  font-size: 16px;
+}
+
+#clock {
+  color: #cba6f7;
+  font-weight: bold;
+}
+
+#pulseaudio {
+  color: #89b4fa;
+}
+
+#network {
+  color: #94e2d5;
+}
+
+#cpu {
+  color: #fab387;
+}
+
+#memory {
+  color: #a6e3a1;
+}
+
+#battery {
+  color: #f9e2af;
+}
+
+#battery.critical {
+  color: #f38ba8;
+}
+
+#taskbar button {
+  padding: 2px 8px;
+  margin: 0 2px;
+  border-radius: 10px;
+  color: #cdd6f4;
+  background: transparent;
+}
+
+#taskbar button.active {
+  background: rgba(137, 180, 250, 0.28);
+  color: #ffffff;
+}

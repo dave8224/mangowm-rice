@@ -1,0 +1,13 @@
+background-color=#1e1e2eee
+text-color=#cdd6f4ff
+border-color=#89b4faff
+progress-color=over #89b4fa
+border-size=2
+border-radius=14
+padding=12
+default-timeout=5000
+font=JetBrainsMono Nerd Font 11
+width=360
+height=120
+margin=12
+icons=1
